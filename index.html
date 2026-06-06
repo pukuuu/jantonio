@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>jantonio.dev</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <button class="lang-toggle" id="langToggle" type="button">ES</button>
+
+    <div class="page">
+      <aside class="sidebar reveal">
+        <div class="logo"><span>&gt;_</span> jantonio.dev</div>
+
+        <div class="profile-card">
+          <div class="avatar">
+            <img src="profile.jpg" alt="Jordan San Martin Flores" />
+          </div>
+
+          <h1>Jordan San Martin Flores</h1>
+          <p data-i18n="profileRole">Systems Engineer</p>
+
+          <div class="chips">
+            <span data-i18n="chipSystems">Development</span>
+            <span data-i18n="chipInfra">Infrastructure</span>
+            <span data-i18n="chipAutomation">Automation</span>
+          </div>
+        </div>
+
+        <nav class="nav">
+          <a href="#whoami">~/whoami</a>
+          <a href="#experience">~/experience.log</a>
+          <a href="#production">~/production</a>
+          <a href="#capabilities">~/capabilities.txt</a>
+          <a href="#stack">~/stack.txt</a>
+          <a href="#education">~/education.txt</a>
+          <a href="#contact">~/contact.sh</a>
+        </nav>
+
+        <div class="mini-terminal">
+          <p><span>jordan@jantonio</span>:~$ uptime</p>
+          <p data-i18n="miniFocus">focus: production systems</p>
+          <p data-i18n="miniStatus">status: building</p>
+        </div>
+      </aside>
+
+      <main class="main">
+        <section class="hero reveal" id="whoami">
+          <p class="command terminal-command" data-text="$ whoami"></p>
+
+          <h2 data-i18n="heroTitle">
+            Building production systems, infrastructure and automation.
+          </h2>
+
+          <p class="quote" data-i18n="heroQuote">
+            I may not know it yet, but that does not mean I will not do it well.
+          </p>
+
+          <p class="lead">
+            <span data-i18n="heroLeadA">
+              Computer Science Engineer focused on systems development,
+              infrastructure, automation and production-grade operational
+              solutions.
+            </span>
+            <span data-i18n="heroLeadB">
+              I currently maintain a logistics platform used to manage more than
+            </span>
+            <strong
+              ><span class="counter" data-target="5000">0</span>
+              <span data-i18n="monthlyShipments"
+                >monthly deliveries</span
+              ></strong
+            >.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#production" data-i18n="btnProduction"
+              >View production work</a
+            >
+            <a href="#contact" class="secondary" data-i18n="btnContact"
+              >Contact</a
+            >
+          </div>
+        </section>
+
+        <section class="section reveal" id="experience">
+          <p
+            class="command terminal-command"
+            data-text="$ cat experience.log"
+          ></p>
+
+          <div class="experience-list">
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="folder" data-i18n="current">current</span>
+                  <h3>SM Transportes</h3>
+                </div>
+                <strong data-i18n="smtDate">February 2026 — Present</strong>
+              </div>
+
+              <p data-i18n="smtExpDesc">
+                Responsible for the development, infrastructure and technical
+                operation of SMT Platform.
+              </p>
+
+              <ul class="clean-list">
+                <li data-i18n="smtLi1">Frontend and backend development</li>
+                <li data-i18n="smtLi2">
+                  Design and implementation of REST APIs
+                </li>
+                <li data-i18n="smtLi3">Android mobile application in Kotlin</li>
+                <li data-i18n="smtLi4">
+                  Linux infrastructure administration on OVH
+                </li>
+                <li data-i18n="smtLi5">
+                  Cloudflare, DNS, domains and cloud services
+                </li>
+                <li data-i18n="smtLi6">
+                  Dashboards, KPIs, reports and GPS tracking
+                </li>
+                <li data-i18n="smtLi7">Internal process automation</li>
+                <li data-i18n="smtLi8">
+                  Support, monitoring and continuous improvement
+                </li>
+              </ul>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="folder" data-i18n="experience">experience</span>
+                  <h3>Transanmartin</h3>
+                </div>
+                <strong>March 2023 — February 2025</strong>
+              </div>
+
+              <p data-i18n="transDesc">
+                Support and development specialist, helping with technical
+                operations, internal infrastructure and digital systems.
+              </p>
+
+              <ul class="clean-list">
+                <li data-i18n="transLi1">
+                  Technical support and infrastructure
+                </li>
+                <li data-i18n="transLi2">Digital systems maintenance</li>
+                <li data-i18n="transLi3">
+                  Internal tools development and improvement
+                </li>
+                <li data-i18n="transLi4">Operational troubleshooting</li>
+              </ul>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="folder" data-i18n="experience">experience</span>
+                  <h3>Agencia de Diseño SPA</h3>
+                </div>
+                <strong>January 2023 — October 2024</strong>
+              </div>
+
+              <p data-i18n="agencyDesc">
+                Front-end development and support for web projects, databases,
+                mockups and website maintenance.
+              </p>
+
+              <ul class="clean-list">
+                <li data-i18n="agencyLi1">Front-end development</li>
+                <li>HTML, CSS & JavaScript</li>
+                <li data-i18n="agencyLi3">WordPress and corporate websites</li>
+                <li data-i18n="agencyLi4">Database and mockup support</li>
+              </ul>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="folder" data-i18n="internship">internship</span>
+                  <h3>Equifax Chile S.A.</h3>
+                </div>
+                <strong>April 2023 — July 2023</strong>
+              </div>
+
+              <p data-i18n="equifaxDesc">
+                Internship Trainee in a corporate environment, participating in
+                technical tasks, agile methodologies and internal process
+                support.
+              </p>
+
+              <ul class="clean-list">
+                <li data-i18n="equifaxLi1">Git and agile methodologies</li>
+                <li data-i18n="equifaxLi2">Technical team support</li>
+                <li data-i18n="equifaxLi3">Corporate environment experience</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal" id="production">
+          <p
+            class="command terminal-command"
+            data-text="$ cat production.log"
+          ></p>
+
+          <article class="project featured-project">
+            <span class="badge" data-i18n="productionBadge">PRODUCTION</span>
+
+            <h3>SMT Platform</h3>
+
+            <p>
+              <span data-i18n="platformDescA"
+                >Logistics platform used to manage more than</span
+              >
+              <strong
+                ><span class="counter" data-target="5000">0</span>
+                <span data-i18n="monthlyShipments"
+                  >monthly deliveries</span
+                ></strong
+              >.
+            </p>
+
+            <p data-i18n="platformDescB">
+              System developed and maintained by me, including backend,
+              frontend, mobile app, REST APIs, cloud infrastructure, GPS
+              tracking, KPIs and reports.
+            </p>
+
+            <div class="project-stats">
+              <div>
+                <span data-i18n="statVolume">Volume</span>
+                <strong
+                  ><span class="counter" data-target="5000">0</span>+
+                  <span data-i18n="deliveriesMonth"
+                    >deliveries / month</span
+                  ></strong
+                >
+              </div>
+
+              <div>
+                <span data-i18n="statUsers">Users</span>
+                <strong
+                  ><span class="counter" data-target="40">0</span>+
+                  <span data-i18n="operationalUsers"
+                    >operational users</span
+                  ></strong
+                >
+              </div>
+
+              <div>
+                <span data-i18n="statDrivers">Drivers</span>
+                <strong
+                  ><span class="counter" data-target="30">0</span>
+                  <span data-i18n="approx">approx.</span></strong
+                >
+              </div>
+            </div>
+
+            <div class="tags">
+              <span>Linux</span><span>OVH</span><span>Cloudflare</span
+              ><span>REST API</span> <span>PHP</span><span>JavaScript</span
+              ><span>Kotlin</span><span>Android</span> <span>GPS</span
+              ><span>Dashboards</span><span>KPIs</span><span>Reports</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://smtransportes.cl" target="_blank"
+                >smtransportes.cl →</a
+              >
+              <a href="https://smtransportes.app" target="_blank"
+                >smtransportes.app →</a
+              >
+            </div>
+          </article>
+
+          <p
+            class="command small-command terminal-command"
+            data-text="$ ls -la ~/infrastructure"
+          ></p>
+
+          <div class="project-list">
+            <article class="project reveal">
+              <h3>SMT Infrastructure</h3>
+              <p data-i18n="smtInfraDesc">
+                Infrastructure deployed on OVH for logistics operations: Linux
+                VPS, Docker, Cloudflare, DNS, backups, APIs and production
+                services.
+              </p>
+
+              <div class="tags">
+                <span>OVH</span><span>Ubuntu LTS</span><span>Docker</span>
+                <span>Cloudflare</span><span>DNS</span><span>SSH</span>
+              </div>
+            </article>
+
+            <article class="project reveal">
+              <h3>MapuCraft Infrastructure</h3>
+              <p data-i18n="mapuDesc">
+                Infrastructure administration for a gaming community. Server
+                started in 2017, with a history of 120 concurrent users and
+                operation through Pterodactyl.
+              </p>
+
+              <div class="tags">
+                <span>Linux</span><span>Pterodactyl</span><span>Minecraft</span>
+                <span>OVH</span><span>Cloudflare</span>
+              </div>
+
+              <div class="project-links">
+                <a href="https://mapucraft.com" target="_blank"
+                  >mapucraft.com →</a
+                >
+              </div>
+            </article>
+          </div>
+
+          <p
+            class="command small-command terminal-command"
+            data-text="$ ls -la ~/websites"
+          ></p>
+
+          <div class="websites-grid">
+            <article class="website-card reveal">
+              <div>
+                <span class="folder">website</span>
+                <h3>SM Transportes</h3>
+                <p data-i18n="webSm">
+                  Corporate website for a logistics and transportation company.
+                </p>
+              </div>
+              <a href="https://smtransportes.cl" target="_blank"
+                >smtransportes.cl →</a
+              >
+            </article>
+
+            <article class="website-card reveal">
+              <div>
+                <span class="folder">website</span>
+                <h3>Andes ITAD</h3>
+                <p data-i18n="webAndes">
+                  Website for an IT equipment recycling and disposition company.
+                </p>
+              </div>
+              <a href="https://andesitad.cl" target="_blank">andesitad.cl →</a>
+            </article>
+
+            <article class="website-card reveal">
+              <div>
+                <span class="folder">website</span>
+                <h3>Vamaco</h3>
+                <p data-i18n="webVamaco">
+                  Corporate website for a metallurgy and industrial services
+                  company.
+                </p>
+              </div>
+              <a href="https://vamaco.cl" target="_blank">vamaco.cl →</a>
+            </article>
+
+            <article class="website-card reveal">
+              <div>
+                <span class="folder">e-commerce</span>
+                <h3>Xbit</h3>
+                <p data-i18n="webXbit">
+                  Online store focused on retro consoles, videogames and gaming
+                  products.
+                </p>
+              </div>
+              <a href="https://xbit.cl" target="_blank">xbit.cl →</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal" id="capabilities">
+          <p
+            class="command terminal-command"
+            data-text="$ cat capabilities.txt"
+          ></p>
+
+          <div class="capabilities-grid">
+            <article class="cap-card reveal">
+              <h3 data-i18n="capWebTitle">Web Development</h3>
+              <ul>
+                <li data-i18n="capWeb1">Custom web systems</li>
+                <li data-i18n="capWeb2">Frontend and backend</li>
+                <li data-i18n="capWeb3">REST APIs and integrations</li>
+                <li data-i18n="capWeb4">Responsive design</li>
+              </ul>
+            </article>
+
+            <article class="cap-card reveal">
+              <h3 data-i18n="capInfraTitle">Infrastructure</h3>
+              <ul>
+                <li data-i18n="capInfra1">Linux, VPS and SSH</li>
+                <li data-i18n="capInfra2">Cloudflare, DNS and domains</li>
+                <li data-i18n="capInfra3">Operational Docker</li>
+                <li data-i18n="capInfra4">Production debugging</li>
+              </ul>
+            </article>
+
+            <article class="cap-card reveal">
+              <h3 data-i18n="capAutoTitle">Automation</h3>
+              <ul>
+                <li data-i18n="capAuto1">WhatsApp bots</li>
+                <li data-i18n="capAuto2">Automated operational flows</li>
+                <li data-i18n="capAuto3">Notifications and reports</li>
+                <li data-i18n="capAuto4">Service integrations</li>
+              </ul>
+            </article>
+
+            <article class="cap-card reveal">
+              <h3 data-i18n="capMobileTitle">Mobile / Multiplatform</h3>
+              <ul>
+                <li data-i18n="capMobile1">Operational native Android</li>
+                <li data-i18n="capMobile2">GPS, camera and permissions</li>
+                <li data-i18n="capMobile3">API consumption</li>
+                <li data-i18n="capMobile4">Web and mobile applications</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal" id="stack">
+          <p class="command terminal-command" data-text="$ cat stack.txt"></p>
+
+          <div class="stack-box">
+            <div class="stack-row">
+              <span>WordPress REST API</span
+              ><strong data-i18n="levelSpecialized">Specialized</strong>
+            </div>
+            <div class="stack-row">
+              <span>WooCommerce</span
+              ><strong data-i18n="levelSpecialized">Specialized</strong>
+            </div>
+            <div class="stack-row">
+              <span>PHP</span
+              ><strong data-i18n="levelExperienced">Experienced</strong>
+            </div>
+            <div class="stack-row">
+              <span>HTML / CSS</span
+              ><strong data-i18n="levelExperienced">Experienced</strong>
+            </div>
+            <div class="stack-row">
+              <span>JavaScript</span
+              ><strong data-i18n="levelOperational">Operational</strong>
+            </div>
+            <div class="stack-row">
+              <span>Linux / VPS / SSH</span
+              ><strong data-i18n="levelExperienced">Experienced</strong>
+            </div>
+            <div class="stack-row">
+              <span>Cloudflare / DNS</span
+              ><strong data-i18n="levelExperienced">Experienced</strong>
+            </div>
+            <div class="stack-row">
+              <span>Docker</span
+              ><strong data-i18n="levelOperational">Operational</strong>
+            </div>
+            <div class="stack-row">
+              <span>Android / Kotlin</span
+              ><strong data-i18n="levelOperational">Operational</strong>
+            </div>
+            <div class="stack-row">
+              <span>Git / GitHub</span
+              ><strong data-i18n="levelOperational">Operational</strong>
+            </div>
+            <div class="stack-row">
+              <span data-i18n="problemSolving">Problem solving</span
+              ><strong data-i18n="levelSpecialized">Specialized</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="section reveal" id="education">
+          <p
+            class="command terminal-command"
+            data-text="$ cat education.txt"
+          ></p>
+
+          <div class="education-grid">
+            <article class="timeline-card reveal">
+              <span class="folder" data-i18n="formalEducation"
+                >formal education</span
+              >
+              <h3>Duoc UC</h3>
+              <p data-i18n="duocDegree">
+                Computer Science Engineering · 2019 — 2023
+              </p>
+              <strong data-i18n="duocTitle"
+                >Graduated as Computer Science Engineer</strong
+              >
+            </article>
+
+            <article class="timeline-card reveal">
+              <span class="folder" data-i18n="certifications"
+                >certifications</span
+              >
+              <h3 data-i18n="currentCerts">Current certifications</h3>
+
+              <ul class="clean-list">
+                <li>Scrum Fundamentals</li>
+                <li>Google Cloud Fundamentals: Core Infrastructure</li>
+                <li>Responsive Web Design</li>
+              </ul>
+            </article>
+
+            <article class="timeline-card reveal">
+              <span class="folder">roadmap</span>
+              <h3 data-i18n="currentlyStudying">Currently studying</h3>
+
+              <ul class="clean-list">
+                <li>Linux</li>
+                <li>Docker</li>
+                <li>Cloudflare</li>
+                <li>DevOps / SRE</li>
+                <li data-i18n="databases">Databases</li>
+                <li>Kotlin</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section contact reveal" id="contact">
+          <p class="command terminal-command" data-text="$ ./contact.sh"></p>
+
+          <div class="contact-links">
+            <a href="mailto:contact@jantonio.dev">contact@jantonio.dev</a>
+            <a
+              href="https://www.linkedin.com/in/jordan-urzua-san-martin-9aa966214/"
+              target="_blank"
+              >LinkedIn</a
+            >
+            <a href="#" target="_blank">GitHub</a>
+            <a href="https://jantonio.dev" target="_blank">jantonio.dev</a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
